@@ -1,10 +1,9 @@
 <details>
 <summary>Getting Started</summary>
-- Starter example
-- Setting up the modes
-- Creating the service
-- Creating a new form
-- Connecting to GraphQL
-- Connecting to a RESTful API
-
+<p>Starter example</p>
+<p>Setting up the modes</p>
+<p>Creating the service</p>
+<p>Creating a new form</p>
+<p>Connecting to GraphQL</p>
+<p>Connecting to a RESTful API</p>
 </details>
