@@ -1,6 +1,6 @@
 <details>
 <summary>Getting Started</summary>
-<p>Starter example</p>
+[Starter example](Starter-example)
 <p>Setting up the modes</p>
 <p>Creating the service</p>
 <p>Creating a new form</p>
