@@ -1,5 +1,5 @@
-### Getting Started
-* [[Starter example]|Starter example]
+### [[Getting Started|Getting Started]]
+* [[Starter example|Starter example]]
 
 <p>Setting up the modes</p>
 <p>Creating the service</p>
