@@ -10,4 +10,20 @@ FormQL comes with the following features:
 - **Field formatting with Text-Mask**: includes the ability to format fields such as currencies and dates.
 - **Extensible**: ability to extend the forms with your own custom components.
 
-[[Getting Started|Getting Started]]
+# Demo
+- Formql.io: https://formql.io/example/#/form/contactInfo/edit
+- Stackblitz: https://stackblitz.com/edit/formql-example
+
+# Libraries
+
+Core libraries
+- [`@formql/core`](https://www.npmjs.com/package/@formql/core)
+- [`@formql/editor`](https://www.npmjs.com/package/@formql/editor)
+
+Bundles
+- [`@formql/material`](https://www.npmjs.com/package/@formql/material)
+
+## Contact us
+
+- Website - [https://formql.io](https://formql.io/)
+- Twitter - [@formql_io](https://twitter.com/formql_io)
