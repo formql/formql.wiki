@@ -1,4 +1,4 @@
-# Overview
+## Overview
 
 FormQL is a framework for building dynamic forms in Angular. The name comes from the paradigm behind GraphQL, cherry pick the data that your form needs by defining the binding property or schema of each field in the form.
 
