@@ -6,4 +6,12 @@
 * [[Creating a new form|Creating a new form]]
 * [[Connecting to a RESTful API|Connecting to a RESTful API]]
 * [[Connecting to GraphQL|Connecting to GraphQL]]
-### [[Editor|Editor]]
+### [[FormQL Editor|FormQL Editor]]
+* [[Form Structure|Form Structure]]
+* [[Layouts|Layouts]]
+* [[Pages|Pages]]
+* [[Sections|Sections]]
+* [[Components|Components]]
+* [[Rules|Rules]]
+* [[Actions|Actions]]
+
