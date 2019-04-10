@@ -2,8 +2,7 @@
 ### [[Overview|Overview]]
 * [[Starter example|Starter example]]
 * [[FormQL selectors|FormQL selectors]]
-
-<p>Setting up the modes</p>
+* [[Creating the service|Creating the service]]
 <p>Creating the service</p>
 <p>Creating a new form</p>
 <p>Connecting to GraphQL</p>
