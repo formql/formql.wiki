@@ -11,6 +11,7 @@ The idea behind the framework is to make it easier for users to create forms by 
 * **Section**: Defines a specific section or card in the form. A section is a [FormGroup](https://angular.io/api/forms/FormGroup) object that can contain one or more components. See [[Sections|Sections]] for more info.
 * **Components**: These are components that comes with the framework, they represent the main functionality of a form: textbox, datepicker, textarea, radio button, checkbox, label and buttons. FormQL comes with a set of [[Bundles|Bundles]] 
  for each design system such as Material Design and Bootstrap.
+* **Validators**: These are Angular [validators](https://angular.io/api/forms/Validators) that are implemented using FormQL Rules. See [[Rules|Rules]] for more details
 
 ![FormQL architecture](https://formql.io/assets/formql-architecture.png)
 
