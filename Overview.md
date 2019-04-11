@@ -7,6 +7,7 @@ The idea behind the framework is to make it easier for users to create forms by 
 ## Architecture
 
 * **Layout**: This is a component that defines the main look and feel of the form
+* **Page**: Defines a specific section or card in the form
 * **Section**: Defines a specific section or card in the form
 * **Components**: These are components that comes with the framework, they represent the main functionality of a form: textbox, datepicker, textarea, radio button, checkbox, label and buttons. There are also a set of Bundles for each design system such as Material Design and Bootstrap (see section [[Bundles|Bundles]])
 
