@@ -18,6 +18,7 @@
 * [[Material|Material]]
 * [[Bootstrap|Bootstrap]]
 ### [[Extending FormQL|Extending FormQL]]
+* [[Creating custom layouts|Creating custom layouts]]
 * [[Creating custom components|Creating custom components]]
 * [[Custom validators|Custom validators]]
 * [[Custom actions|Custom actions]]
