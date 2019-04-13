@@ -2,7 +2,7 @@
 ### [[Overview|Overview]]
 * [[Starter example|Starter example]]
 * [[FormQL selectors|FormQL selectors]]
-* [[Creating the service|Creating the service]]
+* [[Creating the interfacing service|Creating the interfacing service]]
 * [[Creating a new form|Creating a new form]]
 * [[Connecting to a RESTful API|Connecting to a RESTful API]]
 * [[Connecting to GraphQL|Connecting to GraphQL]]
