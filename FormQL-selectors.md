@@ -17,11 +17,11 @@ There are two selectors to use FormQL: formql and formql-editor
 />
 ```
 Input parameters:
-* **formName** (`string`): name of the form to load.
-* **ids** (`Array<string>`): list of ids used for retrieving the data for the form.
-* **mode** (`FormQLMode`): mode to load the form (View or Edit mode)
-* **reactiveForm** (`FormGroup`): name of the form to load.
-* **customMetadata** (`any`): custom metadata to be used in components. NOTE: This property is not being used at the moment, the functionality will be released in version 0.4
+* **formName** (`string` - required): Name of the form to load.
+* **ids** (`Array<string>` - default: null): List of ids used for retrieving the data for the form.
+* **mode** (`FormQLMode` - default: ViewMode): Mode to load the form (View or Edit mode)
+* **reactiveForm** (`FormGroup` - default: null): Reactive form to be used to load the form, this is used if the parent component needs to have access to the form.
+* **customMetadata** (`any` - default: null): Custom metadata to be used in components. NOTE: This property is not being used at the moment, the functionality will be released in version 0.4
 
 Output parameters:
 * **formLoaded** (`EventEmitter<boolean>`): event triggered when the form finished loading
