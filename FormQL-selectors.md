@@ -1,6 +1,7 @@
 ## FormQL selectors
-There are two selectors to use FormQ: formql and formql-editor
+There are two selectors to use FormQL: formql and formql-editor
 
+### FormQL (imported from @formql/core)
 ```html
 <formql
     [formName]
@@ -28,6 +29,7 @@ Output parameters:
 * **formSaveEnd)** (EventEmitter<boolean>): event triggered when the form finishes saving the form
 * **formError)** (EventEmitter<any>): event triggered when there is an error on the form, it returns a value with the error message
 
+### FormQL Editor (imported from @formql/editor)
 ```html
 <formql-editor
     [formName]
