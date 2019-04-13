@@ -26,7 +26,7 @@ import { FormQLEditorModule } from '@formql/editor';
     FormQLModule,
     FormQLEditorModule,
   ],
-  <pre>providers: [MyAppService, {provide: 'FormQLService', useClass: MyAppService }],</pre>
+  providers: [MyAppService, {provide: 'FormQLService', useClass: MyAppService }],
   bootstrap: [AppComponent]
 })
 export class AppModule { }
