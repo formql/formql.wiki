@@ -18,10 +18,10 @@ There are two selectors to use FormQL: formql and formql-editor
 ```
 Input parameters:
 * **formName** (`string` - required): Name of the form to load.
-* **ids** (`Array<string>` - default: null): List of ids used for retrieving the data for the form.
-* **mode** (`FormQLMode` - default: ViewMode): Mode to load the form (View or Edit mode)
-* **reactiveForm** (`FormGroup` - default: null): Reactive form to be used to load the form, this is used if the parent component needs to have access to the form.
-* **customMetadata** (`any` - default: null): Custom metadata to be used in components. NOTE: This property is not being used at the moment, the functionality will be released in version 0.4
+* **ids** (`Array<string>` - default: `null`): List of ids used for retrieving the data for the form.
+* **mode** (`FormQLMode` - default: `FormQLMode.View`): Mode to load the form (View or Edit mode)
+* **reactiveForm** (`FormGroup` - default: `null`): Reactive form to be used to load the form, this is used if the parent component needs to have access to the form.
+* **customMetadata** (`any` - default: `null`): Custom metadata to be used in components. NOTE: This property is not being used at the moment, the functionality will be released in version 0.4
 
 Output parameters:
 * **formLoaded** (`EventEmitter<boolean>`): event triggered when the form finished loading
@@ -39,7 +39,7 @@ Output parameters:
 />
 ```
 Input parameters:
-* **formName** (`string`): name of the form to load.
-* **ids** (`Array<string>`): list of ids used for retrieving the data for the form.
-* **mode** (`FormQLMode`): mode to load the form (View or Edit mode)
-* **pathOpenViewMode** (`string`): path to for opening the form in View Mode, this is used when the user clicks on "Open View Mode" in the top right hand side of the FormQL editor
+* **formName** (`string` - required): name of the form to load.
+* **ids** (`Array<string>` - default: `null`): list of ids used for retrieving the data for the form.
+* **mode** (`FormQLMode` - default: `FormQLMode.Edit`): mode to load the form (View or Edit mode)
+* **pathOpenViewMode** (`string` - default: `'/#/form/{0}'`): path to for opening the form in View Mode, this is used when the user clicks on "Open View Mode" in the top right hand side of the FormQL editor
