@@ -38,3 +38,8 @@ Output parameters:
     [pathOpenViewMode]
 />
 ```
+Input parameters:
+* **formName** (string): name of the form to load.
+* **ids** (Array<string>): list of ids used for retrieving the data for the form.
+* **mode** (FormQLMode): mode to load the form (View or Edit mode)
+* **pathOpenViewMode** (string): path to for opening the form in View Mode, this is used when the user clicks on "Open View Mode" in the top right hand side of the FormQL editor
