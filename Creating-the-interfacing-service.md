@@ -5,10 +5,10 @@ Any application that intends to use FormQL needs to implement a service that fol
 ```typescript
 export interface IFormQLService {
     getData(dataSource: FormDataSource, ids: Array<string>): Observable<any>;
-    saveData(dataSource: FormDataSource, ids: Array<string>, data: any): Observable<any>;
     getForm(name: string): Observable<FormWindow>;
     getForms(): Observable<Array<FormWindow>>;
     saveForm(name: string, form: FormWindow): Observable<any>;
+    saveData(dataSource: FormDataSource, ids: Array<string>, data: any): Observable<any>;
 }
 ```
 In order to let FormQL use the service, the app needs to 
