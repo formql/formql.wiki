@@ -1,1 +1,1 @@
-Starter example
+The quickest way to get up an running using FormQL in your local machine is to download the stater example, this is a small app with the minimum requirements needed for running FormQL.
