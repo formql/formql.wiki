@@ -39,9 +39,8 @@ import { IFormQLService, FormWindow, FormDataSource } from "@formql/core";
 @Injectable()
 export class MyAppService implements IFormQLService {
 
-    constructor(private http: HttpClient) {
+    constructor(private http: HttpClient) {}
 
-    }
     getData(dataSource: FormDataSource, ids: Array<string>): Observable<any> {
         // get data implementation
     }    
@@ -49,15 +48,19 @@ export class MyAppService implements IFormQLService {
     getForm(name: string): Observable<FormWindow> {
         // get form implementation
     }
+
     getForms(): Observable<Array<FormWindow>> {
         // get forms implementation ( return a list with all the forms available)
     }
+
     saveForm(name: string, form: FormWindow): Observable<FormWindow> {
         // save form implementation
     }
+
     saveData(dataSource: FormDataSource, ids: Array<string>, data: any): Observable<any> {
         // save data implementation
     }
+
 }
 ```
 
