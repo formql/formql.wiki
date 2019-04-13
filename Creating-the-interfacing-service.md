@@ -1,2 +1,2 @@
 ## Interfacing Service
-Any application that intends to use FormQL needs to implement a service that follows the `IFormQLService` signature (in the package [@formql/core](https://www.npmjs.com/package/@formql/core)), this allows FormQL to interact with the data, this gives the flexibility to use any backend technology.
+Any application that intends to use FormQL needs to implement a service that follows the `IFormQLService` signature (in the package [@formql/core](https://www.npmjs.com/package/@formql/core)), this allows FormQL to interact with the form and data, this gives the flexibility to let the application choose the backend technology
