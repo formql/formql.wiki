@@ -15,6 +15,18 @@ There are two selectors to use FormQ: formql and formql-editor
     (formError)
 />
 ```
+Input parameters:
+* **formName** (string): name of the form to load.
+* **ids** (Array<string>): list of ids used for retrieving the data for the form.
+* **mode** (FormQLMode): mode to load the form (View or Edit mode)
+* **reactiveForm** (FormGroup): name of the form to load.
+* **customMetadata** (any): custom metadata to be used in components. NOTE: This property is not being used at the moment, the functionality will be released in version 0.4
+
+Output parameters:
+* **formLoaded** (EventEmitter<boolean>): event triggered when the form finished loading
+* **formSaveStart** (EventEmitter<boolean>): event triggered when the form begins saving the form
+* **formSaveEnd)** (EventEmitter<boolean>): event triggered when the form finishes saving the form
+* **formError)** (EventEmitter<any>): event triggered when there is an error on the form, it returns a value with the error message
 
 ```html
 <formql-editor
