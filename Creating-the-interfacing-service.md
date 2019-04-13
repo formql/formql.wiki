@@ -12,7 +12,7 @@ export interface IFormQLService {
 }
 ```
 In order to let FormQL use the service, the app needs to 
-* Define the Service in 'NgModule' making sure to link the service with the string `'FormQLService'`
+1. Define the Service in 'NgModule' making sure to link the service with the string `'FormQLService'`
 ```typescript
 @NgModule({
   declarations: [
@@ -28,9 +28,6 @@ In order to let FormQL use the service, the app needs to
 })
 export class AppModule { }
 ```
-
-
-
-* Cre
+2. Create the service implementing the `IFormQLService` interface
 
 
