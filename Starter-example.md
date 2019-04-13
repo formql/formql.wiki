@@ -9,5 +9,5 @@ cd formql/examples/01-starter-example
 npm install
 npm start
 ```
-
+![FormQL starter app](https://formql.io/assets/formql-starter-app.png)
 
