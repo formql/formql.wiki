@@ -6,14 +6,17 @@ Any application that intends to use FormQL needs to implement a service that fol
 export interface IFormQLService {
     getData(dataSource: FormDataSource, ids: Array<string>): Observable<any>;
     saveData(dataSource: FormDataSource, ids: Array<string>, data: any): Observable<any>;
-    getForm(name: string): Observable<any>;
-    getForms(): Observable<any>;
+    getForm(name: string): Observable<FormWindow>;
+    getForms(): Observable<Array<FormWindow>>;
     saveForm(name: string, form: FormWindow): Observable<any>;
 }
 ```
 In order to let FormQL use the service, the app needs to 
 1. Define the Service in 'NgModule' making sure to link the service with the string `'FormQLService'`
 ```typescript
+import { FormQLModule } from '@formql/core';
+import { FormQLEditorModule } from '@formql/editor';
+
 @NgModule({
   declarations: [
     AppComponent
@@ -30,4 +33,31 @@ export class AppModule { }
 ```
 2. Create the service implementing the `IFormQLService` interface
 
+```typescript
+import { IFormQLService, FormWindow, FormDataSource } from "@formql/core";
+
+@Injectable()
+export class MyAppService implements IFormQLService {
+
+    constructor(private http: HttpClient) {
+
+    }
+    getData(dataSource: FormDataSource, ids: Array<string>): Observable<any> {
+        // get data implementation
+    }    
+
+    getForm(name: string): Observable<FormWindow> {
+        // get form implementation
+    }
+    getForms(): Observable<Array<FormWindow>> {
+        // get forms implementation ( return a list with all the forms available)
+    }
+    saveForm(name: string, form: FormWindow): Observable<FormWindow> {
+        // save form implementation
+    }
+    saveData(dataSource: FormDataSource, ids: Array<string>, data: any): Observable<any> {
+        // save data implementation
+    }
+}
+```
 
