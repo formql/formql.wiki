@@ -11,3 +11,26 @@ export interface IFormQLService {
     saveForm(name: string, form: FormWindow): Observable<any>;
 }
 ```
+In order to let FormQL use the service, the app needs to 
+* Define the Service in 'NgModule' making sure to link the service with the string `'FormQLService'`
+```typescript
+@NgModule({
+  declarations: [
+    AppComponent
+  ],
+  imports: [
+    BrowserModule,
+    FormQLModule,
+    FormQLEditorModule,
+  ],
+  providers: [MyAppService, {provide: 'FormQLService', useClass: MyAppService }],
+  bootstrap: [AppComponent]
+})
+export class AppModule { }
+```
+
+
+
+* Cre
+
+
