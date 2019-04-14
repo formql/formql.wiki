@@ -31,7 +31,8 @@ import { FormQLEditorModule } from '@formql/editor';
 })
 export class AppModule { }
 ```
-2. Create the service implementing the `IFormQLService` interface
+2. Create the service implementing the `IFormQLService` interface. 
+NOTE: The `FormWindow` object is the representation of the form, it's advised that you implement the same object in your backend rather than storing it as a `string` 
 
 ```typescript
 import { IFormQLService, FormWindow, FormDataSource } from "@formql/core";
