@@ -9,6 +9,7 @@
 ### [[FormQL Editor|FormQL Editor]]
 * [[Form configuration|Form configuration]]
 * [[Layouts|Layouts]]
+* [[Layout Directive|Layout Directive]]
 * [[Pages|Pages]]
 * [[Sections|Sections]]
 * [[Components|Components]]
