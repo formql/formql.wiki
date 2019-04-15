@@ -3,5 +3,6 @@ When editing an existing form, the editor will display gear icon on the top righ
 
 ![Form configuration](https://formql.io/assets/formql-editor-form-editor.png)
 
-#### Properties
+### Properties
 * **Form Name**: Name of the current form
+* **Form Layout Component**: Layout used on the form, this cannot be changed once the form is created
