@@ -7,7 +7,7 @@
 * [[Connecting to a RESTful API|Connecting to a RESTful API]]
 * [[Connecting to GraphQL|Connecting to GraphQL]]
 ### [[FormQL Editor|FormQL Editor]]
-* [[Form Structure|Form Structure]]
+* [[Form|Form]]
 * [[Layouts|Layouts]]
 * [[Pages|Pages]]
 * [[Sections|Sections]]
