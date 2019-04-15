@@ -1,4 +1,4 @@
-### Overview
+## Overview
 Pages are containers for sections in the form, they are loaded inside the layout specified in the [[form configuration|form configuration]]. 
 
 ### Page Editor
