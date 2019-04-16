@@ -25,8 +25,8 @@ Input parameters:
 
 Output parameters:
 * **formLoaded** (`EventEmitter<boolean>`): event triggered when the form finished loading
-* **formSaveStart** (`EventEmitter<boolean>`): event triggered when the form begins saving the form
-* **formSaveEnd)** (`EventEmitter<boolean>`): event triggered when the form finishes saving the form
+* **formSaveStart** (`EventEmitter<boolean>`): event triggered when the form begins saving the data
+* **formSaveEnd)** (`EventEmitter<boolean>`): event triggered when the form finishes saving the data
 * **formError)** (`EventEmitter<any>`): event triggered when there is an error on the form, it returns a value with the error message
 
 ### FormQL Editor (imported from @formql/editor)
