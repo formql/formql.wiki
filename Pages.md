@@ -10,5 +10,5 @@ The most important property of the page is the template configuration, these are
 See [[Layout Directive|Layout Directive]] for mode details about configuring the page template
 
 ## Page Rules
-Rules allows to hide or make pages read only based on a condition.<br>
+Rules allows to hide or make pages read only based on a condition. See [[Rules|Rules]] for more details.<br>
 NOTE: Rules are not implemented in pages and are due to be delivered in version 0.4.0
