@@ -11,4 +11,5 @@ See [[Layout Directive|Layout Directive]] for mode details about configuring the
 
 ## Page Rules
 Rules allows to hide or make pages read only. 
+&nbsp;
 NOTE: Rules are not implemented in pages and are due to be delivered in version 0.4.0
