@@ -13,4 +13,4 @@ There are a number of properties in the component editor as seen in the screensh
 
 * **Component Id**: component internal identifier, this is read only
 * **Label**: label to show in the component, this can be used to display the label on an input field, a title for a graph or any other type of component
-* **Component Name**: picklist with the list of components available, it will contain the components coming with FormQL, components from the Bundles if they are installed in the app and any other custom component created (see [[Creating custom components|Creating custom components]] for more details)
+* **Component Name**: picklist with the list of components available, it will contain the components coming with FormQL, components from the Bundles if they are installed in the app and any other custom component created in the application that implements the FormQL signature (see [[Creating custom components|Creating custom components]] for more details)
