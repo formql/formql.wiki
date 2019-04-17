@@ -14,4 +14,4 @@ There are a number of properties in the component editor as seen in the screensh
 * **Component Id**: component internal identifier, this is read only
 * **Label**: label to show in the component, this can be used to display the label on an input field, a title for a graph or any other type of component
 * **Component Name**: picklist with the list of components available, it will contain the components coming with FormQL, components from the Bundles if they are installed in the app and any other custom component created in the application that implements the FormQL signature (see [[Creating custom components|Creating custom components]] for more details)
-* **Type**: this property is accessible from the component and can be used an specific type of functionality (e.g. type in `FormQLInputComponent` is passed to the type value in the input tag `<input type="{value}">`)
+* **Type**: this property is accessible from the component and can be used to specify a type of functionality (e.g. type in `FormQLInputComponent` is passed to the type property in the input tag `<input type="{value}">`)
