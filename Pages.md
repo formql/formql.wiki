@@ -5,7 +5,7 @@ Pages are containers for sections in the form, they are loaded inside the layout
 The page editor can be opened by clicking on the button below the FormQL logo
 ![Page Editor](http://formql.io/assets/formql-editor-page-editor.png)
 
-### Page properties
+### Page Properties
 The most important property of the page is the template configuration, these are a set of parameters that define the grid system within the page. The template uses the CSS property [grid-template-areas](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-areas) in the [Grid Layout specification](https://www.w3.org/TR/css-grid-2/).
 See [[Layout Directive|Layout Directive]] for mode details about configuring the page template
 
