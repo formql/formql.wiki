@@ -5,3 +5,4 @@ FormQL comes with a basic list of components but they can be extended by using t
 
 ## Component Editor
 A component can be edited by clicking on the pencil icon that appears on the top of the component area when hovering over it
+![Component Editor](https://formql.io/assets/formql-editor-component-editor.gif)
