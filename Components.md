@@ -1,7 +1,7 @@
 ## Overview
 Components in FormQL are the representation of an interaction with the user such an input field or an interactive graph. These components implement the [ControlValueAccessor](https://angular.io/api/forms/ControlValueAccessor) from [Reactive Forms](https://angular.io/guide/reactive-forms) to create a custom form control directive.
 
-FormQL comes with a basic list of components but they can be extended by using the [[Bundles]] for specific design systems such as Bootstrap or Material Design. There is also possible to extend FormQL by creating your own [[Creating custom components|Creating custom components]]
+FormQL comes with a basic list of components but they can be extended by using the [[Bundles]] for specific design systems such as Bootstrap or Material Design. There is also possible to extend FormQL by creating your own custom components. See  [[Creating custom components|Creating custom components]] for more details.
 
 ## Component Editor
 A section can be edited by clicking on the pencil icon that appears on the top right hand corner when hovering over a section 
