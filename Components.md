@@ -4,4 +4,4 @@ Components in FormQL are the representation of an interaction with the user such
 FormQL comes with a basic list of components but they can be extended by using the [[Bundles]] for specific design systems such as Bootstrap or Material Design. It is also possible to extend FormQL by creating your own custom components, see  [[Creating custom components|Creating custom components]] for more details.
 
 ## Component Editor
-A section can be edited by clicking on the pencil icon that appears on the top right hand corner when hovering over a section 
+A component can be edited by clicking on the pencil icon that appears on the top of the component area when hovering over it
