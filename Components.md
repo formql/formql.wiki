@@ -10,3 +10,7 @@ A component can be edited by clicking on the pencil icon that appears on the top
 ## Component Properties
 There are a number of properties in the component editor as seen in the screenshot below
 ![Component Properties](https://formql.io/assets/formql-editor-component-editor-2.png)
+
+* **Component Id**: Component internal identifier, this is read only
+* **Label**: Label to show in the component, this can be used to display the label on an input field, a title for a graph or any other type of component
+* **Component Name**: 
