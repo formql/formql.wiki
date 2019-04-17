@@ -10,4 +10,4 @@ In the same way as on pages, section have a a template configuration, these are 
 See [[Layout Directive|Layout Directive]] for mode details about configuring the section template
 
 ## Section Rules
-Rules allows to hide or make sections read only. NOTE: Rules are not implemented in sections and are due to be delivered in FormQL 0.4.0
+Rules allows to hide or make sections read only. NOTE: Rules are not implemented in sections and are due to be delivered in version 0.4.0
