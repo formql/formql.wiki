@@ -26,3 +26,5 @@ Example: In an object where the data is:
 }
 ```
 in order to map the firstName attribute to the component, the schema needs to be defined as `contact.firstName`
+* **TextMask** (`string`): regular expression to be passed for formatting the value, FormQL implements internally the 
+[angular2-text-mask](https://www.npmjs.com/package/angular2-text-mask)
