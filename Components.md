@@ -19,10 +19,10 @@ There are a number of properties in the component editor as seen in the screensh
 Example: In an object where the data is:
 ```json
 {
-"contact": {
-"firstName": "Pedro",
-"lastName": "Garcia"
-}
+    "contact": {
+        "firstName": "Pedro",
+        "lastName": "Garcia"
+    }
 }
 ```
 in order to map the firstName attribute to the component, the schema needs to be defined as `contact.firstName`
