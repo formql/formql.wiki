@@ -20,5 +20,5 @@ In the following example, the body of a page in FornQL is configured to show 4 c
 2. FormQL shows the page with 4 cells
 ![FormQL Editor Layout](https://formql.io/assets/formql-editor-layout-directive-2.png)
 3. Pages in FormQL holds sections so they can be dragged and dropped.
-![FormQL Editor Layout](https://formql.io/assets/formql-editor-layout-directive-page.gif)
+![FormQL Editor Layout](https://formql.io/assets/formql-editor-directive-layout-page.gif)
 
