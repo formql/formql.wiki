@@ -29,4 +29,4 @@ in order to map the firstName attribute to the component, the schema needs to be
 * **TextMask** (`string`): the framework implements internally the 
 [angular2-text-mask](https://www.npmjs.com/package/angular2-text-mask) library, this field is used to pass the regular expression and format the value.
 * **Configuration** (`any` - JSON object): custom configuration to be passed to the component.
-* **Style** (`any` - JSON object): object to be passed to the component wrapper [ngStyle](https://angular.io/api/common/NgStyle)
+* **Style** (`any` - JSON object): object to be passed to the component wrapper as an Angular [ngStyle](https://angular.io/api/common/NgStyle)
