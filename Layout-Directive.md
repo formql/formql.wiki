@@ -4,7 +4,16 @@ The layout directive handles the rendering of the grid system using the [CSS gri
 ### CSS grid areas
 The layout directive uses [CSS grid areas](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-areas) to define the number of columns and rows that should be displayed in any given page or section.
 There are four parameters used by the directive:
-* **gridTemplateColumns** (`string`): the [grid-template-columns](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns) parameter as specified in the CSS grid specification. e.g. "50px 50px" defines the widths of a CSS grid with two columns.
-* **gridTemplateRows** (`string`): the [grid-template-rows](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-rows) parameter as specified in the CSS grid specification. e.g. "10px 10px" defines the height of a CSS grid with two rows.
+* **gridTemplateColumns** (`string`): the [grid-template-columns](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns) parameter as specified in the CSS grid specification. e.g. "100px 100px" defines the widths of a CSS grid with two columns.
+* **gridTemplateRows** (`string`): the [grid-template-rows](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-rows) parameter as specified in the CSS grid specification. e.g. "50px 50px" defines the height of a CSS grid with two rows.
 * **gridTemplateAreas** (`string`): the [grid-template-areas](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-areas) parameter as specified in the CSS grid specification. e.g. "topleft topright" "bottomleft bottomright" defines a grid with 4 areas.
 * **style** (`any` - JSON object): [ngStyle](https://angular.io/api/common/NgStyle) object to be passed to the container that uses the directive.
+
+### Example 1
+See an example of a CSS grid with are definition 
+https://codepen.io/jstoppa/pen/xezdZJ
+
+### Example 2
+In the following example, the body of a section is configured to show 4 cells
+
+
