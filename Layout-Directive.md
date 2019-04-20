@@ -10,10 +10,15 @@ There are four parameters used by the directive:
 * **style** (`any` - JSON object): [ngStyle](https://angular.io/api/common/NgStyle) object to be passed to the container that uses the directive.
 
 ### Example 1
-See an example of a CSS grid with are definition 
-https://codepen.io/jstoppa/pen/xezdZJ
+See an example of a CSS grid with 4 cells definition [in this Codepen](https://codepen.io/jstoppa/pen/xezdZJ)
 
 ### Example 2
-In the following example, the body of a section is configured to show 4 cells
+In the following example, the body of a page in FornQL is configured to show 4 cells
+
+1. In the page editor, the template parameters are defined as explained in this article 
+
+2. FormQL shows the page with 4 cells
+
+3. Pages in FormQL holds sections so they can be dragged and dropped.
 
 
