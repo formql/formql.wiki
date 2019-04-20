@@ -16,9 +16,9 @@ See an example of a CSS grid with 4 cells definition [in this Codepen](https://c
 In the following example, the body of a page in FornQL is configured to show 4 cells
 
 1. In the page editor, the template parameters are defined as explained in this article 
-
+![FormQL Editor Layout](https://formql.io/assets/formql-editor-layout-directive-1.png)
 2. FormQL shows the page with 4 cells
-
+![FormQL Editor Layout](https://formql.io/assets/formql-editor-layout-directive-2.png)
 3. Pages in FormQL holds sections so they can be dragged and dropped.
 
 
