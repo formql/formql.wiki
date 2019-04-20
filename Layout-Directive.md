@@ -1,0 +1,2 @@
+### Overview
+The layout directive handles the rendering of the grid system within FormQL. There are two places where the structure of the form can be defined: pages and sections, both can have a header, body and footer, and they all can be 
