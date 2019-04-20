@@ -7,7 +7,4 @@ There are four parameters used by the directive:
 * **gridTemplateColumns** (`string`): the [grid-template-columns](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns) parameter as specified in the CSS grid specification. e.g. "50px 50px" defines the widths of a CSS grid with two columns.
 * **gridTemplateRows** (`string`): the [grid-template-rows](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-rows) parameter as specified in the CSS grid specification. e.g. "10px 10px" defines the height of a CSS grid with two rows.
 * **gridTemplateAreas** (`string`): the [grid-template-areas](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-areas) parameter as specified in the CSS grid specification. e.g. "topleft topright" "bottomleft bottomright" defines a grid with 4 areas.
-* **style** (`string`): the [ngStyle](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-areas) parameter as specified in the CSS grid specification. e.g. "topleft topright" "bottomleft bottomright" defines a grid with 4 areas.
-
-
-
+* **style** (`any` - JSON object): [ngStyle](https://angular.io/api/common/NgStyle) object to be passed to the container that uses the directive.
