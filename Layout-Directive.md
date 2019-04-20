@@ -19,7 +19,7 @@ In the following example, the body of a page in FornQL is configured to show 4 c
 ![FormQL Editor Layout - Page](https://formql.io/assets/formql-editor-layout-directive-1.png)
 2. FormQL shows the page with 4 cells
 ![FormQL Editor Layout - Page](https://formql.io/assets/formql-editor-layout-directive-2.png)
-3. Pages in FormQL holds sections so they can be dragged and dropped.
+3. Pages in FormQL hold sections so they can be dragged and dropped into the page
 ![FormQL Editor Layout - Page](https://formql.io/assets/formql-editor-directive-layout-page.gif)
 
 ### Example 3 - Configuring template in a FormQL Section
@@ -28,5 +28,5 @@ In the following example, the body and header of a section in FornQL is configur
 ![FormQL Editor Layout - Section](https://formql.io/assets/formql-editor-layout-directive-section-1.png)
 2. FormQL shows the section with 1 cell in the header and 4 cells in the body
 ![FormQL Editor Layout - Section](https://formql.io/assets/formql-editor-layout-directive-section-2.png)
-1. In the section editor, the template parameters are defined as explained in this article
+3. Sections in FormQL hold components so they can be dragged and dropped into the section
 ![FormQL Editor Layout - Section](https://formql.io/assets/formql-editor-directive-layout-section.gif)
