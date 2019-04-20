@@ -9,11 +9,11 @@ There are four parameters used by the directive:
 * **gridTemplateAreas** (`string`): the [grid-template-areas](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-areas) parameter as specified in the CSS grid specification. e.g. "topleft topright" "bottomleft bottomright" defines a grid with 4 areas.
 * **style** (`any` - JSON object): [ngStyle](https://angular.io/api/common/NgStyle) object to be passed to the container that uses the directive.
 
-#### Example 1
+### Example 1
 See an example of a CSS grid with are definition 
 https://codepen.io/jstoppa/pen/xezdZJ
 
-#### Example 2
+### Example 2
 In the following example, the body of a section is configured to show 4 cells
 
 
