@@ -9,10 +9,10 @@ There are four parameters used by the directive:
 * **gridTemplateAreas** (`string`): the [grid-template-areas](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-areas) parameter as specified in the CSS grid specification. e.g. "topleft topright" "bottomleft bottomright" defines a grid with 4 areas.
 * **style** (`any` - JSON object): [ngStyle](https://angular.io/api/common/NgStyle) object to be passed to the container that uses the directive.
 
-### Example 1
+### Example 1 - CSS grid areas example in CodePen
 See an example of a CSS grid with 4 cells definition [in this Codepen](https://codepen.io/jstoppa/pen/xezdZJ)
 
-### Example 2
+### Example 2 - Configuring template in a FormQL Page
 In the following example, the body of a page in FornQL is configured to show 4 cells
 
 1. In the page editor, the template parameters are defined as explained in this article 
@@ -20,5 +20,5 @@ In the following example, the body of a page in FornQL is configured to show 4 c
 2. FormQL shows the page with 4 cells
 ![FormQL Editor Layout](https://formql.io/assets/formql-editor-layout-directive-2.png)
 3. Pages in FormQL holds sections so they can be dragged and dropped.
-
+![FormQL Editor Layout](https://formql.io/assets/formql-editor-layout-directive-page.gif)
 
