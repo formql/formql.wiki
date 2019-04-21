@@ -17,6 +17,6 @@ When editing a component in FormQL Editor, the rules are evaluated in real time 
 In the gif below, the calculated field in a form is being changed, the result and an error is displayed while typing in the expression for calculated fields
 ![FormQL Editor - Rules - Calculated Field Example](https://formql.io/assets/formql-editor-rules-edit-calculated-field.gif)
 
-### Example 2 - Editing hidden rule
+### Example 2 - Editing hidden rule condition
 In the gif below, a component with a textarea field is being edited and a value is shown with the result in real time
 ![FormQL Editor - Rules - Calculated Field Example](https://formql.io/assets/formql-editor-rules-edit-hidden-rule.gif)
