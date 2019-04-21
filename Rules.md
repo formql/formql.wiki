@@ -6,6 +6,6 @@ FormQL comes with 4 types of rule, they
 * **Calculated Field**: this rule calculates a component value based on a static or dynamic value. Static being a fix value (e.g. the value of a field to be always `true`) and a dynamic value is a rule that depends on another values (e.g. contact.firstName + " " + contact.lastName). It's recommended that components that use this rule should also be read only
 * **Hidden**: this rule hides the component if the condition expression evaluates to true.
 * **Read Only**: makes the component read only if the condition expression evaluates to true.
-* **Required**: makes the component required if the condition expression evaluates to true. There is also the ability to write an error message to display when the field has not been populated.
+* **Required**: makes the component required if the condition expression evaluates to true. There is also the ability to write an error message that will be displayed when the form is validated and the field is not populated.
 
 ### Expression 
