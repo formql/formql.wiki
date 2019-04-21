@@ -8,4 +8,5 @@ FormQL comes with 4 types of rule, they
 * **Read Only**: makes the component read only if the condition expression evaluates to true.
 * **Required**: makes the component required if the condition expression evaluates to true. There is also the ability to write an error message that will be displayed when the form is validated and the field is not populated.
 
-### Expression 
+### Condition Expression 
+The expression used on every rule is a JavaScript expression that gets evaluated against the data imputed in the form. When modifying the rules in the FormQL Editor, the rules are evaluated in real time and the result shown below the expression
