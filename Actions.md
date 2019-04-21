@@ -3,3 +3,6 @@ Actions are a set of form events that can be triggered from any component that i
 
 ### Type of actions
 * **save**: triggers a form save
+* **validate**: emits an event to force the validation of the form
+* **validateAndSave**: triggers the validation of the form followed by a save if the validation doesn't return any error
+
