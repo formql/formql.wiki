@@ -8,4 +8,5 @@ Actions are a set of form events that can be triggered from any component that i
 * **custom**: this event triggers custom messages across components. NOTE: this type of action is not yet released
 
 ### Example - Configuring an action in FormQL Editor
-In the gif below, the save action is being configured in a button 
+In the gif below, the save action is being configured in a button.
+![FormQL Editor - Actions - Save](https://formql.io/assets/formql-editor-actions-button-save.gif)
