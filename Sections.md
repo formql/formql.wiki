@@ -7,7 +7,7 @@ A section can be edited by clicking on the pencil icon that appears on the top r
 
 ## Section Properties
 In the same way as on pages, sections have a template configuration, these are a set of parameters that define the grid system within the section. The template uses the CSS property [grid-template-areas](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-areas) in the [Grid Layout specification](https://www.w3.org/TR/css-grid-2/).
-See [[Layout Directive|Layout Directive]] for mode details about configuring the section template
+See [[Layout directive|Layout directive]] for mode details about configuring the section template
 
 ## Section Rules
 Rules allows hiding or making sections read only based on a condition. See [[Rules|Rules]] for more details.<br>
