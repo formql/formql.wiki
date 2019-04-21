@@ -2,7 +2,7 @@
 Rules are a set of expressions that control the state of each component in the form. 
 
 ### Rule Types
-FormQL comes with 4 types of rule, there is also the ability to create custom rules (
+FormQL comes with 4 types of rule, there is also the ability to create custom rules (see [[Custom validators|Custom validators]])
 * **Calculated Field**: this rule calculates a component value based on a static or dynamic value. Static being a fix value (e.g. the value of a field to be always `true`) and a dynamic value is a rule that depends on another values (e.g. contact.firstName + " " + contact.lastName). It's recommended that components that use this rule should also be read only
 * **Hidden**: this rule hides the component if the condition expression evaluates to true.
 * **Read Only**: makes the component read only if the condition expression evaluates to true.
