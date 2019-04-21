@@ -5,4 +5,5 @@ Actions are a set of form events that can be triggered from any component that i
 * **save**: triggers a form save
 * **validate**: emits an event to force the validation of the form
 * **validateAndSave**: triggers the validation of the form followed by a save if the validation doesn't return any error
+* **custom**: this event triggers custom messages across components. NOTE: this type of action is not yet released
 
