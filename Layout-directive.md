@@ -12,7 +12,7 @@ There are four parameters used by the directive:
 ### Example 1 - CSS grid areas example in CodePen
 See an example of a CSS grid with 4 cells definition [in this Codepen](https://codepen.io/jstoppa/pen/xezdZJ)
 
-### Example 2 - Configuring template in a FormQL Page
+### Example 2 - Configuring the template in a FormQL Page
 In the following example, the body of a page in FornQL is configured to show 4 cells
 
 1. In the page editor, the template parameters are defined as explained in this article 
@@ -22,7 +22,7 @@ In the following example, the body of a page in FornQL is configured to show 4 c
 3. Pages in FormQL hold sections so they can be dragged and dropped into the page
 ![FormQL Editor Layout - Page](https://formql.io/assets/formql-editor-directive-layout-page.gif)
 
-### Example 3 - Configuring template in a FormQL Section
+### Example 3 - Configuring the template in a FormQL Section
 In the following example, the body and header of a section in FornQL is configured to show 1 cell in the header and 4 cells in the body
 1. In the section editor, the template parameters are defined as explained in this article
 ![FormQL Editor Layout - Section](https://formql.io/assets/formql-editor-layout-directive-section-1.png)
