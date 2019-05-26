@@ -1,2 +1,2 @@
 ## Overview
-FormQL has the ability to load any Angular component programmatically, it uses the [Dynamic Component Loader](https://angular.io/guide/dynamic-component-loader) technique 
+FormQL has the ability to load any Angular component programmatically using the [Dynamic Component Loader](https://angular.io/guide/dynamic-component-loader) technique, this gives the ability to add extra functionality and provide bespoke functionality to your form. This page explains the steps to configure any component \
