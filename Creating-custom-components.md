@@ -5,12 +5,12 @@ FormQL loads the fields in the form programmatically using the [Dynamic Componen
 Creating a new component in FormQL is nothing different than implementing the [ControlValueAccessor](https://angular.io/api/forms/ControlValueAccessor#description) in a Reactive Form with a few extra steps depending on the properties we want the component to have. 
 
 The properties required by FormQL are:
-* componentName (`string`): static property with the name of the component, this is the name used by FormQL to identify the component. 
+* **componentName** (`string`): static property with the name of the component, this is the name used by FormQL to identify the component. 
 ```TypeScript
 export class MyComponent implements ControlValueAccessor {
     static componentName = 'MyComponent';
 ```
-* formQLComponent (`boolean`): static property used by FormQL to differentiate the component from any other one that can be loaded programmatically.
+* **formQLComponent** (`boolean`): static property used by FormQL to differentiate the component from any other one that can be loaded programmatically.
 ```TypeScript
 export class FormQLLabelComponent implements ControlValueAccessor {
     static componentName = 'FormQLLabelComponent';
