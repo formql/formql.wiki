@@ -5,7 +5,7 @@ FormQL loads the fields in the form programmatically using the [Dynamic Componen
 Creating a new component in FormQL is nothing different than implementing the [ControlValueAccessor](https://angular.io/api/forms/ControlValueAccessor#description) in a Reactive Form with a few extra steps depending on the properties we want the component to have. 
 
 The properties used by FormQL are:
-* **componentName** (`string`): static property with the name of the component, this is the name used by FormQL to identify the component. 
+* **componentName** (`string` - required): static property with the name of the component, this is the name used by FormQL to identify the component. 
 ```TypeScript
 export class MyComponent implements ControlValueAccessor {
     static componentName = 'MyComponent';
@@ -19,7 +19,17 @@ export class MyComponent implements ControlValueAccessor {
     static formQLComponent = true;
     // ...
 ```
-* **validators** (`Array<FormValidator>`): static array with the list of [validators](https://angular.io/api/forms/Validators) the component supports. FormValidator is a property exposed by the @formql/core package and it's defined as follows:
+* **@Input field** (`FormComponent<T>` - required): input attribute that passes the properties of the component. FormComponent is an interface exposed by the @formql/core package
+```TypeScript
+export class MyComponent implements ControlValueAccessor {
+    static componentName = 'MyComponent';
+    static formQLComponent = true;
+
+    @Input() field: FormComponent<string>;
+    // ...
+```
+
+* **validators** (`Array<FormValidator>` - required): static array with the list of [validators](https://angular.io/api/forms/Validators) the component supports. FormValidator is an interface exposed by the @formql/core package and it's defined as follows:
 ```TypeScript
 export interface FormValidator {
     name: string;
