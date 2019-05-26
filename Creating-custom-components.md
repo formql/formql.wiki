@@ -10,3 +10,9 @@ The properties required by FormQL are:
 export class MyComponent implements ControlValueAccessor {
     static componentName = 'MyComponent';
 ```
+* formQLComponent (`boolean`): static property used by FormQL to differentiate the component from any other one that can be loaded programmatically.
+```TypeScript
+export class FormQLLabelComponent implements ControlValueAccessor {
+    static componentName = 'FormQLLabelComponent';
+    static formQLComponent = true;
+```
