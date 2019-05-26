@@ -75,11 +75,7 @@ export interface FormAction {
 ```TypeScript
 import { Component, Input, forwardRef, OnInit } from '@angular/core';
 import { ControlValueAccessor, NG_VALUE_ACCESSOR, NG_VALIDATORS, Validators, FormControl } from '@angular/forms';
-import { FormComponent } from '../models/form-component.model';
-import { createNumberMask, createAutoCorrectedDatePipe } from 'text-mask-addons';
-import { HelperService } from '../services/helper.service';
-import { FormValidator } from '../models/rule.model';
-
+import { FormComponent, FormValidator } from '@formql/core';
 
 @Component({
     selector: 'app-my-component',
