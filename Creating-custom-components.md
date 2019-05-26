@@ -28,7 +28,7 @@ export class MyComponent implements ControlValueAccessor {
     @Input() field: FormComponent<string>;
     // ...
 ```
-* **@Input formControl** (`FormControl` - required): input object that passes [FormControl](https://angular.io/api/forms/FormControl) assigned to the component. FormComponent is an interface exposed by the @formql/core package
+* **@Input formControl** (`FormControl` - required): input object that passes the [FormControl](https://angular.io/api/forms/FormControl) assigned to the component. FormComponent is an interface exposed by the @formql/core package
 ```TypeScript
 export class MyComponent implements ControlValueAccessor {
     static componentName = 'MyComponent';
