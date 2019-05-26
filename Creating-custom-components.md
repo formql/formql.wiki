@@ -91,17 +91,17 @@ import { FormComponent, FormValidator } from '@formql/core';
     providers: [
         {
             provide: NG_VALUE_ACCESSOR,
-            useExisting: forwardRef(() => FormQLInputComponent),
+            useExisting: forwardRef(() => MyComponent),
             multi: true
         },
         {
             provide: NG_VALIDATORS,
-            useExisting: forwardRef(() => FormQLInputComponent),
+            useExisting: forwardRef(() => MyComponent),
             multi: true
         }]
 })
-export class FormQLInputComponent implements ControlValueAccessor {
-    static componentName = 'FormQLInputComponent';
+export class MyComponent implements ControlValueAccessor {
+    static componentName = 'MyComponent';
     static formQLComponent = true;
     static validators = [
         <FormValidator>{
@@ -111,7 +111,7 @@ export class FormQLInputComponent implements ControlValueAccessor {
         }
     ];
 
-    @Input() field: FormComponent<any>;
+    @Input() field: FormComponent<string>;
     @Input() formControl: FormControl;
 
     private _value: string;
