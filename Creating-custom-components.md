@@ -26,3 +26,4 @@ export interface FormValidator {
     parameters: any;
 }
 ```
+The component can implement any of the [existing validators](https://angular.io/api/forms/Validators#static-methods) or implement its own custom ones
