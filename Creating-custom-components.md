@@ -39,7 +39,7 @@ export class MyComponent implements ControlValueAccessor {
     // ...
 ```
 
-* **validators** (`Array<FormValidator>` - required): static array with the list of [validators](https://angular.io/api/forms/Validators) the component supports. FormValidator is an interface exposed by the @formql/core package and it's defined as follows:
+* **validators** (`Array<FormValidator>` - optional): static array with the list of [validators](https://angular.io/api/forms/Validators) the component supports. FormValidator is an interface exposed by the @formql/core package and it's defined as follows:
 ```TypeScript
 export interface FormValidator {
     name: string;
@@ -61,4 +61,12 @@ export class MyComponent implements ControlValueAccessor {
         }
     ];
     // ...
+```
+* **actions** (`Array<FormAction>` - optional): static array with the list of actions the component can perform. FormAction is an interface exposed by the @formql/core package and it's defined as follows:
+```TypeScript
+export interface FormAction {
+    key: FormActionType;
+    customkey: string;
+    parameters: any;
+}
 ```
