@@ -13,8 +13,8 @@ export class MyComponent implements ControlValueAccessor {
 The component can implement any existing Angular validator or a bespoke validator. T
 * **formQLComponent** (`boolean`): static property used by FormQL to differentiate the component from any other one that can be loaded programmatically.
 ```TypeScript
-export class FormQLLabelComponent implements ControlValueAccessor {
-    static componentName = 'FormQLLabelComponent';
+export class MyComponent implements ControlValueAccessor {
+    static componentName = 'MyComponent';
     static formQLComponent = true;
 ```
 * **validators** (`Array<FormValidator>`): static array with the list of [validators](https://angular.io/api/forms/Validators) the component supports. FormValidator is a property exposed by the @formql/core package and it's defined as follows:
@@ -26,4 +26,16 @@ export interface FormValidator {
     parameters: any;
 }
 ```
-The component can implement any of the [existing validators](https://angular.io/api/forms/Validators#static-methods) or implement its own custom ones
+The component can implement any of the [existing validators](https://angular.io/api/forms/Validators#static-methods) or implement its own [custom ones](https://angular.io/guide/form-validation#custom-validators)
+```TypeScript
+export class MyComponent implements ControlValueAccessor {
+    static componentName = 'MyComponent';
+    static formQLComponent = true;
+    static validators = [
+        <FormValidator>{
+            name: 'Required',
+            validator: Validators.required,
+            key: 'required'
+        }
+    ];
+```
