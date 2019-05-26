@@ -26,7 +26,7 @@ export interface FormValidator {
     parameters: any;
 }
 ```
-The component can implement any of the [existing validators](https://angular.io/api/forms/Validators#static-methods) or implement its own [custom ones](https://angular.io/guide/form-validation#custom-validators)
+The component can implement any of the [existing validators](https://angular.io/api/forms/Validators#static-methods) or implement its own [custom ones](https://angular.io/guide/form-validation#custom-validators). Below is an example of a component implementing the required validator.
 ```TypeScript
 export class MyComponent implements ControlValueAccessor {
     static componentName = 'MyComponent';
@@ -38,4 +38,5 @@ export class MyComponent implements ControlValueAccessor {
             key: 'required'
         }
     ];
+    ...
 ```
