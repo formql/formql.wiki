@@ -16,3 +16,4 @@ export class FormQLLabelComponent implements ControlValueAccessor {
     static componentName = 'FormQLLabelComponent';
     static formQLComponent = true;
 ```
+* **validators** (`Array<FormValidator>`): static array with the list of [validators](https://angular.io/api/forms/Validators) the component supports
