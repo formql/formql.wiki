@@ -116,7 +116,6 @@ export class MyComponent implements ControlValueAccessor {
     @Input() formControl: FormControl;
 
     private _value: string;
-    private _propagateChange = (_: any) => { };
 
     get value(): any {
         return this._value;
@@ -124,7 +123,6 @@ export class MyComponent implements ControlValueAccessor {
 
     set value(value: any) {
         this._value = value;
-        this._propagateChange(this._value);
     }
 
     writeValue(value: string): void {
@@ -132,9 +130,7 @@ export class MyComponent implements ControlValueAccessor {
             this._value = value;
     }
 
-    registerOnChange(fn: any): void {
-        this._propagateChange = fn;
-    }
+    registerOnChange(fn: any): void {}
 
     registerOnTouched(fn: any): void { }
 }
