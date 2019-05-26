@@ -16,4 +16,12 @@ export class FormQLLabelComponent implements ControlValueAccessor {
     static componentName = 'FormQLLabelComponent';
     static formQLComponent = true;
 ```
-* **validators** (`Array<FormValidator>`): static array with the list of [validators](https://angular.io/api/forms/Validators) the component supports
+* **validators** (`Array<FormValidator>`): static array with the list of [validators](https://angular.io/api/forms/Validators) the component supports. FormValidator is a property exposed by the @formql/core package and it's defined as follows:
+```TypeScript
+export interface FormValidator {
+    name: string;
+    key: string;
+    validator: ValidatorFn;
+    parameters: any;
+}
+```
