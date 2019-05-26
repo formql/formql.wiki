@@ -2,5 +2,8 @@
 FormQL loads the fields in the form programmatically using the [Dynamic Component Loader](https://angular.io/guide/dynamic-component-loader) technique, this gives the ability to create your own components and add bespoke functionality to your form. This article explains the steps to create your own custom components and add them to the form using the editor.
 
 ## ControlValueAccessor
-Creating a new component in FormQL is nothing different than implementing the [ControlValueAccessor](https://angular.io/api/forms/ControlValueAccessor#description) in a Reactive Form with a few extra steps depending on the properties we want the component to have.
+Creating a new component in FormQL is nothing different than implementing the [ControlValueAccessor](https://angular.io/api/forms/ControlValueAccessor#description) in a Reactive Form with a few extra steps depending on the properties we want the component to have. 
+
+The properties required by FormQL are:
+* componentName (`string`)
 
