@@ -73,7 +73,7 @@ export interface FormAction {
 
 ### Example 
 ```TypeScript
-import { Component, Input, forwardRef, OnInit } from '@angular/core';
+import { Component, Input, forwardRef } from '@angular/core';
 import { ControlValueAccessor, NG_VALUE_ACCESSOR, 
          NG_VALIDATORS, Validators, FormControl } from '@angular/forms';
 import { FormComponent, FormValidator } from '@formql/core';
